@@ -5,6 +5,7 @@ irabでテストをするとき利用
 $ irb -I{#PATH}
 ```
   
-irb -Ilib  
-require 'gitcommand'  
-Gitcommand.gittest（ファイル名）
+
+(1) irb -Ilib  
+(2) require 'gitcommand'  
+(3) Gitcommand.gittest（ファイル名）
