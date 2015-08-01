@@ -18,7 +18,7 @@ $ irb -I{#PATH}
 |   -- setup  
 |-- gitcommand-0.0.0.gem  
 |-- gitcommand.gemspec  
--- lib  
+ -- lib  
     |-- gitcommand  
     |   -- version.rb  
     -- gitcommand.rb  
